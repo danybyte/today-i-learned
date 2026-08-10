@@ -18,7 +18,7 @@
   * [cut](https://github.com/danybyte/today-i-learned/blob/main/Linux/cut.md)
 *  **React**
   * [useState](https://github.com/danybyte/today-i-learned/blob/main/React/useState.md) 
-*  **SQL**
+*  **MySQL**
   * [data types](https://github.com/danybyte/today-i-learned/blob/main/sql/data-types.md)
   * [create database](https://github.com/danybyte/today-i-learned/blob/main/sql/create-db.md)
 *  **Django**
